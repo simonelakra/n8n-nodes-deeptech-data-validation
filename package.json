@@ -50,7 +50,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/n8n-nodes-deeptech-data-validation.git"
+    "url": "git+https://github.com/simonelakra/n8n-nodes-deeptech-data-validation.git"
   },
   "author": "DeepTech IA - Simon EL. <deeptech.fr.ia@gmail.com>",
   "license": "MIT",

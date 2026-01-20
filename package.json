@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-deeptech-data-validation",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "n8n node for JSON Schema validation with Ajv",
   "main": "dist/index.js",
   "scripts": {

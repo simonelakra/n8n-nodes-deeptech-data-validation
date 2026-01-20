@@ -48,6 +48,10 @@
   "engines": {
     "node": ">=18.0.0"
   },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/n8n-nodes-deeptech-data-validation.git"
+  },
   "author": "DeepTech IA - Simon EL. <deeptech.fr.ia@gmail.com>",
   "license": "MIT",
   "overrides": {
